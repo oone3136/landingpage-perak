@@ -20,7 +20,7 @@ export function Navbar() {
               height={50}
               className="rounded-full"
             />
-            <span className="text-2xl font-bold text-primary">JAVMINT</span>
+            <span className="text-2xl font-bold text-primary">JAVASIA</span>
           </div>
 
           <div className="hidden md:flex items-center gap-8">
